@@ -1,0 +1,32 @@
+{
+  "pages": {
+    "/(main)/ai-cover-letter/[id]/page": [
+      "static/chunks/node_modules_next_dist_1a6ee436._.js",
+      "static/chunks/app_favicon_ico_mjs_1579f9cb._.js",
+      "static/chunks/[root of the server]__172b74a9._.css",
+      "static/chunks/[root of the server]__21104812._.js",
+      "static/chunks/node_modules_@clerk_shared_dist_runtime_96d0aa13._.js",
+      "static/chunks/node_modules_swr_dist_91bd098a._.js",
+      "static/chunks/node_modules_@clerk_clerk-react_dist_696db4f1._.js",
+      "static/chunks/node_modules_next_0af82a88._.js",
+      "static/chunks/node_modules_af669b34._.js",
+      "static/chunks/_6398b5e9._.js",
+      "static/chunks/app_layout_f0e4c1a2.js",
+      "static/chunks/node_modules_17e71297._.js",
+      "static/chunks/node_modules_micromark-core-commonmark_dev_lib_36a4b45d._.js",
+      "static/chunks/node_modules_parse5_dist_afbcc6e3._.js",
+      "static/chunks/node_modules_@uiw_react-md-editor_esm_d1dc9583._.js",
+      "static/chunks/node_modules_f8f4d0c5._.js",
+      "static/chunks/app_(main)_ai-cover-letter__components_cover-letter-preview_jsx_a47c0b41._.js",
+      "static/chunks/node_modules_@uiw_e5485831._.css",
+      "static/chunks/app_(main)_ai-cover-letter_[id]_page_jsx_b0a571b8._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_49a6ea35._.js",
+      "static/chunks/node_modules_next_dist_compiled_2ce9398a._.js",
+      "static/chunks/node_modules_next_dist_client_43e3ffb8._.js",
+      "static/chunks/node_modules_next_dist_3bfaed20._.js",
+      "static/chunks/node_modules_@swc_helpers_cjs_00636ac3._.js",
+      "static/chunks/_e69f0d32._.js",
+      "static/chunks/_be317ff2._.js"
+    ]
+  }
+}
